@@ -17,7 +17,7 @@ The visual direction is intentionally different from a conventional dashboard. I
 The fastest real demo is the homepage. It runs directly from this repository with Python’s built-in static server:
 
 ```bash
-cd muse-whop
+cd Muse-Whop
 python3 -m http.server 8080
 ```
 
