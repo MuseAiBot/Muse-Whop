@@ -138,4 +138,4 @@ muse-whop/
 
 ## License
 
-No license file is currently present. Until one is added, treat the repository as **all rights reserved** rather than assuming permission to reuse the code or artwork.
+MIT — see [LICENSE](LICENSE).
