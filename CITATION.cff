@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Muse-Whop, please cite it as below."
+type: software
+title: Muse-Whop
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Muse / Whop Control Room - a dark, animated static community launch surface with an orbiting signal background, page-based navigation, support flows, and a FED-OS footer."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Muse-Whop"
+url: "https://museaibot.github.io/Muse-Whop/"
+license: MIT
+keywords:
+  - community
+  - creator-economy
+  - fed-os
+  - fedpromptly
+  - html
+  - membership
+  - muse-ai
+  - museai
